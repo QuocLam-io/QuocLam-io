@@ -95,7 +95,7 @@
   <text class="name" x="425" y="128" text-anchor="middle" fill="#ffffff" font-family="'Courier New', monospace" font-size="48" font-weight="bold" letter-spacing="10">QUOC LAM</text>
 
   <!-- Subtitle -->
-  <text x="425" y="178" text-anchor="middle" fill="#8b949e" font-family="'Courier New', monospace" font-size="14" letter-spacing="5">FRONTEND ENGINEER</text>
+  <text x="425" y="178" text-anchor="middle" fill="#8b949e" font-family="'Courier New', monospace" font-size="14" letter-spacing="5">SOFTWARE DEVELOPER</text>
 
   <!-- NYC badge -->
   <rect x="387" y="194" width="76" height="22" rx="11" fill="none" stroke="#14b8a6" stroke-width="0.8" stroke-opacity="0.5"/>
